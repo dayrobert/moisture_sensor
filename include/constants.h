@@ -1,0 +1,6 @@
+#ifndef CONSTANTS_H_H
+#define CONSTANTS_H_H
+
+#define _APP_NAME "MOISTURE_SERVER"
+
+#endif // CONSTANTS_H_H
